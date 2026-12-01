@@ -4,7 +4,7 @@
 
 ## Professional Summary
 
-Enthusiastic, empathetic software engineering leader closing the gap between strategy and engineering execution. Over 25 years of experience specializing in Ethernet architecture, driver architecture, kernel development, and cross-platform software strategy. Proven track record of leading technical initiatives, influencing executive leadership, and building innovative architectures across Windows, Linux, and embedded systems ecosystems.
+Enthusiastic, empathetic software engineering leader closing the gap between strategy and engineering execution. Over 25 years of experience specializing in Ethernet driver architecture, kernel development, and cross-platform software strategy. Proven track record of leading technical initiatives, influencing executive leadership, and building innovative architectures across Windows Server, Linux, and embedded systems ecosystems.
 
 ## Key Expertise
 
@@ -19,22 +19,29 @@ Enthusiastic, empathetic software engineering leader closing the gap between str
 
 ## Professional Experience
 
-### Ethernet Software Principal Engineer, Technologist
-**Intel Corporation** | 2018 - April 2026
+### Ethernet Software Principal Engineer
+**Intel Corporation** | March 2022 - April 2026
 
-Lead technical strategy for Intel Ethernet product lines with responsibility for kernel driver code, requirements, architecture, and technical direction to engineering, planning and marketing teams.
+Leading technical strategy for Intel Ethernet product lines with responsibility for kernel driver code, requirements, architecture, and technical direction to planning and marketing teams.
 
 - **Intel Infrastructure Processing Unit (IPU)**: Influenced executive and architecture leadership across Intel and Microsoft to layout infrastructure offload to Windows Server. Led enablement of Azure Linux on IPU embedded ARM cores including device driver architecture, RPC interfaces for internal agents, product  feature roadmapping, and paths to market.
-- **Industry Leadership**: Elected member of the Open Programmable Infrastructure Technical Steering Committee representing Intel on the cross-platform open source distribution supporting infrastructure processing units.
 - **Software Legal Compliance**: Drove software legal compliance actions and automation for the Intel Ethernet group. Provided guidance to Intel Legal on software contracts, implemented compliance policy across product releases, and approved license strategy for both closed and open source license software programs.
-- **AI Adoption**: Drove GenAI adoption to 80% as the AI champion for 4000-person business unit. Delivered GitHub CoPilot training classes to Intel engineering teams.
-- **Technical Leader Development**: Drove the Technical Leader nomination process for the software engineering organization of over 800 engineers.
-- **Mentor of the Year 2019**: Awarded by mentees and peers for mentoring and technical guidance.
-- Created and evaluated architecture of new features for Windows drivers, collaborating with Microsoft on technology advancement and roadmapping productization of features for Windows Server and Client including: NDIS Poll Mode, RSSv2, Interrupt refactor, PTPv2, UDP Segmentation, and QUIC offloads into NDIS miniport common product code across Intel Ethernet product lines.
-- Collaborated with Microsoft architects on acceleration for Windows Server networking, SDN, and NFV stacks.
+- **Ethernet Spinout**: Defined and drove software, firmware, security, and legal compliance planning for $2B Ethernet spinout company.
 - **Ethernet Certification**: Drove restructure and alignment of the Server Ethernet Additional Qualifiers for Azure Local to align to NIC usage. [link](https://techcommunity.microsoft.com/blog/networkingblog/nic-certification-updates-in-the-windows-server-catalog/3606506)
 - **Windows Server NetAdapter**: Drove collaboration with Microsoft to enable Windows Server to NetAdapterCx framework.
-- Drove Azure Local enablement (formerly Azure Stack HCI, HUB, and Edge) across Intel Ethernet and Server groups.
+- **Industry Leadership**: Represent Intel on the Open Programmable Infrastructure Technical Steering Committee.
+- **GenAI Adoption**: Drove GenAI adoption to 80% as AI champion for 4000-person business unit. Delivered GitHub CoPilot training classes to Intel engineering teams.
+- **Technical Development**: Drove the Technical Leader nomination process for the software engineering organization of over 800 engineers.
+
+### Ethernet Software Technologist
+**Intel Corporation** | 2018 - March 2022
+
+Created and evaluated initial architecture of new features for Windows drivers, collaborating with Microsoft on technology advancement and roadmapping productization of features for Windows Server and Client.
+
+- Collaborated with Microsoft architects on acceleration for Windows Server networking, SDN, and NFV stacks.
+- Drove architectural design of NDIS Poll Mode, RSSv2, Interrupt refactor, PTPv2, UDP Segmentation, and QUIC offloads into NDIS miniport common product code across Intel Ethernet product lines.
+- **Mentor of the Year 2019**: Awarded by mentees and peers for mentoring and technical guidance.
+- Drove Azure Local enablement (formerly Azure Stack HCI, HUB, and Edge) across Ethernet and Server groups.
 
 ### Engineering Manager
 **Intel Corporation** | 2015 - 2018
@@ -52,14 +59,14 @@ Managed a team of 10 engineers, prioritized engineering activities, budget, plan
 
 Responsible for driving the architecture and engineering of Intel Ethernet and I/O technologies across multiple platforms and product lines.
 
-- **Thunderbolt Software Architect**: Architected Thunderbolt and firmware security framework for Windows, Linux, and Apple platforms. Led notification, device attach, and peer-to-peer networking security. Supervised 3 engineers on driver and application development for Windows. Presented technology to government security agencies national security reviews.
+- **Thunderbolt Software Architect**: Architected security framework for Apple, Linux, and Windows platforms. Led notification, device attach, and peer-to-peer networking security. Supervised 3 engineers on driver and application development for Windows 8+. Presented technology to NSA and GBHQ for national security review.
 - **RDMA Integration**: Drove acquisition integration into Intel Ethernet organization. Expanded RDMA usage beyond HPC ecosystem through Network Direct collaboration.
-- **Crystal Beach (I/O Acceleration)**: Software architect enabling chipset DMA offload for data movement, memory setting, and RAID P+Q operations. Delivered drivers for Windows and Linux.
-- **Direct Cache Access (DCA)**: Software architect for front-side bus and NUMA-aware topologies delivering software optimizations to keep memory "hot" reducing CPU load and increasing bandwidth. Enabled DCA support to deliver increased performance on high-performance workloads. Collaborated with Intel stakeholders on creation of PCI Express TLP Processor Hints (TPH).
-- **Stateless Offloads**: Architected and collaborated on RSS, TCP Offload, RSC, NUMA-aware networking, and Data Center Bridging cabilitieis in Windows.
+- **Crystal Beach (I/O Acceleration)**: Software architect enabling chipset DMA offload for data movement, memory setting, and RAID P+Q operations. Delivered drivers for Linux and Windows.
+- **Direct Cache Access (DCA)**: Software architect for front-side bus and NUMA-aware topologies delivering software optimizations to keep memory "hot" reducing CPU load and increasing bandwidth. Enabled DCA support to deliver increased performance on high-performance workloads.
+- **Stateless Offloads**: Architected RSS, TCP Offload, RSC, NUMA-aware networking, and Data Center Bridging in Windows.
 - **Switch Abstraction Interface (SAI)**: Enabled SAI for Top Of Rack (TOR) Windows-based switches. Publication [Open Compute Project](https://www.opencompute.org/projects/sai) GitHub [link](https://github.com/opencomputeproject/SAI)
 - **Technical Leader Pipeline**: Drove identification and development of software engineers as technical leaders and principal engineers.
-- **Silicon Validation Debug Tools Architecture**: Created and developed multi-OS, layered silicon validation and debug tools architecture for Intel Ethernet spanning 25 years.
+- **Silicon Validation Architecture**: Created and developed multi-OS, layered silicon validation and tools architecture for Intel Ethernet spanning 25 years.
 
 ## Education
 
